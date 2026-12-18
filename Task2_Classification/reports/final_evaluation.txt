@@ -1,0 +1,23 @@
+FINAL MODEL EVALUATION
+==================================================
+
+Dataset: White Wine Quality
+Total samples: 4893
+Features: 11
+Train-test split: 80:20
+Cross-validation: 5-fold Stratified CV
+
+OPTIMIZED PARAMETERS
+--------------------------------------------------
+KNN: {'classifier__n_neighbors': 7, 'classifier__p': 1, 'classifier__weights': 'distance'}
+Decision Tree: {'criterion': 'entropy', 'max_depth': None, 'min_samples_leaf': 1, 'min_samples_split': 2}
+
+FINAL TEST RESULTS
+--------------------------------------------------
+                  Model  Accuracy  Precision   Recall  Macro F1
+          Optimized KNN  0.646578   0.519107 0.456534  0.476045
+Optimized Decision Tree  0.623085   0.436284 0.451844  0.441117
+
+BEST CROSS-VALIDATION SCORES
+KNN Macro F1: 0.4426
+Decision Tree Macro F1: 0.4055
